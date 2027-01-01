@@ -1,91 +1,96 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#080b18">
   <meta name="description" content="Adel Thapet Sadek — Front-End Web Developer">
   <title>Adel Thapet Sadek | Front-End Developer</title>
-
-  <!-- ================= GOOGLE FONTS ================= -->
+  
+  <!-- الخطوط (Inter للإنجليزية و Cairo للعربية) -->
   <link rel="preconnect" href="https://googleapis.com">
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
   <link href="https://googleapis.com" rel="stylesheet">
-
-  <!-- ================= FONT AWESOME ICONS ================= -->
-  <link rel="stylesheet" href="https://cloudflare.com">
-
-  <!-- ================= MAIN STYLESHEET ================= -->
+  
+  <!-- ملف التنسيقات الرئيسي -->
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
-
 <body>
-  <!-- ================= AMBIENT BACKGROUND EFFECTS ================= -->
+
+  <!-- الإضاءات الخلفية الجمالية -->
   <div class="ambient a1"></div>
   <div class="ambient a2"></div>
 
-  <!-- ================= STICKY HEADER / NAVBAR ================= -->
+  <!-- ================= شريط التنقل العلوي الثابت ================= -->
   <header class="header">
-    <a class="logo" href="#home">A<span>.</span><small>delDev</small></a>
-    
-    <!-- Mobile Menu Toggle -->
-    <button class="menu" aria-label="Toggle menu">☰</button>
-    
-    <!-- Navigation Links -->
-    <nav>
-      <a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
-      <a href="#about" data-en="About" data-ar="عني">About</a>
-      <a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a>
-      <a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a>
-      <a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
-    </nav>
-    
-    <!-- Header Actions (Language, Theme, CTA) -->
-    <div class="actions">
-      <button id="language">عربي</button>
-      <button id="theme" aria-label="Toggle theme">☼</button>
-      <a class="talk" href="#contact" data-en="Let's Talk ↗" data-ar="تواصل معي ↗">Let's Talk ↗</a>
+    <div class="header-inner">
+      <a class="logo" href="#home">A<span>.</span><small>delDev</small></a>
+      
+      <button class="menu" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      
+      <nav>
+        <a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
+        <a href="#about" data-en="About" data-ar="عني">About</a>
+        <a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a>
+        <a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a>
+        <a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+      </nav>
+      
+      <div class="actions">
+        <button id="language">عربي</button>
+        <button id="theme" aria-label="Toggle theme">☼</button>
+        <a class="talk" href="https://wa.me/201097139122" target="_blank" rel="noreferrer" data-en="Let's Talk ↗" data-ar="تواصل معي ↗">Let's Talk ↗</a>
+      </div>
     </div>
   </header>
 
-  <!-- ================= MAIN CONTENT ================= -->
   <main>
-
-    <!-- 1. HERO SECTION -->
+    <!-- ================= القسم الرئيسي (Hero) ================= -->
     <section class="hero wrap" id="home">
       <div class="hero-copy">
         <div class="availability">
           <i></i>
           <span data-en="Available for new opportunities" data-ar="متاح لفرص ومشاريع جديدة">Available for new opportunities</span>
         </div>
+        
         <p class="eyebrow" data-en="HELLO, I'M" data-ar="مرحباً، أنا">HELLO, I'M</p>
         <h1>Adel Thapet<br><em>Sadek.</em></h1>
         <h2 data-en="Front-End Web Developer" data-ar="مطور واجهات مواقع الويب">Front-End Web Developer</h2>
+        
         <p class="lead" data-en="I build modern, responsive websites that turn ideas into engaging digital experiences. Focused on clean code, thoughtful design, and smooth user experiences." data-ar="أحوّل الأفكار إلى مواقع عصرية ومتجاوبة وتجارب رقمية جذابة، مع التركيز على الكود المنظم والتصميم المدروس وتجربة المستخدم السلسة.">
           I build modern, responsive websites that turn ideas into engaging digital experiences. Focused on clean code, thoughtful design, and smooth user experiences.
         </p>
         
         <div class="hero-buttons">
           <a class="btn primary" href="#projects" data-en="Explore My Work ↗" data-ar="استعرض أعمالي ↗">Explore My Work ↗</a>
-          <a class="btn secondary" href="#contact" data-en="Contact Me" data-ar="تواصل معي">Contact Me</a>
+          <a class="btn secondary" href="https://wa.me/201097139122" target="_blank" rel="noreferrer" data-en="Contact Me" data-ar="تواصل معي">Contact Me</a>
         </div>
         
         <div class="location">
-          <span class="loc-text" data-en="CAIRO, EGYPT" data-ar="القاهرة، مصر">CAIRO, EGYPT</span> <span class="line-sep"></span> 
-          <a href="mailto:adelthapet3@gmail.com" aria-label="Email">✉</a> 
-          <a href="https://wa.me" target="_blank" rel="noreferrer" aria-label="WhatsApp">◉</a>
+          <span class="loc-text" data-en="CAIRO, EGYPT" data-ar="القاهرة، مصر">CAIRO, EGYPT</span>
+          <i class="line"></i>
+          <!-- رابط مباشر لإرسال رسالة عبر Gmail -->
+          <a href="mailto:adelthapet3@gmail.com" target="_blank" rel="noreferrer" title="Gmail">✉</a>
+          <!-- رابط مباشر للواتساب -->
+          <a href="https://wa.me/201097139122" target="_blank" rel="noreferrer" title="WhatsApp">💬</a>
         </div>
       </div>
 
-      <!-- Hero Visual Art / Code Mockup -->
-      <div class="art">
+      <!-- العناصر البصرية التفاعلية -->
+      <div class="art" dir="ltr">
         <div class="ring r1"></div>
         <div class="ring r2"></div>
         <div class="glow"></div>
         
         <div class="code-window">
           <div class="dots"><b></b><b></b><b></b><span>developer.js</span></div>
-          <code><i>const</i> developer = {<br>&nbsp; creative: <strong>true</strong>,<br>&nbsp; focused: <strong>"You"</strong>,<br>&nbsp; building: <u>"web"</u><br>};</code>
+          <code>
+            <i>const</i> developer = {<br>
+            &nbsp; creative: <strong>true</strong>,<br>
+            &nbsp; focused: <strong>"You"</strong>,<br>
+            &nbsp; building: <u>"web"</u><br>
+            };
+          </code>
         </div>
         
         <div class="laptop">
@@ -94,7 +99,9 @@
             <div class="mock">
               <aside></aside>
               <div>
-                <i></i><strong></strong><strong class="short"></strong>
+                <i></i>
+                <strong></strong>
+                <strong class="short"></strong>
                 <button></button>
                 <section><b></b><b></b><b></b></section>
               </div>
@@ -115,23 +122,31 @@
       </div>
     </section>
 
-    <!-- 2. ABOUT SECTION -->
+    <!-- ================= قسم نبذة عني (About) ================= -->
     <section class="wrap section" id="about">
-      <div class="label">01 <span data-en="A LITTLE ABOUT ME" data-ar="نبذة عني">A LITTLE ABOUT ME</span></div>
+      <div class="label">
+        <span class="num">01</span>
+        <span data-en="A LITTLE ABOUT ME" data-ar="نبذة عني">A LITTLE ABOUT ME</span>
+      </div>
+      
       <div class="about-grid">
         <h2 data-en="I turn ideas into digital experiences." data-ar="أحوّل الأفكار إلى تجارب رقمية مميزة.">I turn ideas into <em>digital experiences.</em></h2>
         <div>
           <p data-en="I'm Adel Thapet Sadek, a Front-End Web Developer based in Cairo, Egypt. I enjoy creating clean, responsive, and user-friendly websites that help businesses build a strong online presence. I combine modern web technologies with attention to detail to deliver experiences that look great and work smoothly across devices." data-ar="أنا عادل ثابت صادق، مطور واجهات مواقع ويب من القاهرة، مصر. أستمتع ببناء مواقع عصرية ومتجاوبة وسهلة الاستخدام تساعد الأنشطة التجارية على تعزيز حضورها الرقمي. أستخدم تقنيات الويب الحديثة مع الاهتمام بالتفاصيل لتقديم مواقع جذابة تعمل بسلاسة على مختلف الأجهزة.">
             I'm Adel Thapet Sadek, a Front-End Web Developer based in Cairo, Egypt. I enjoy creating clean, responsive, and user-friendly websites that help businesses build a strong online presence. I combine modern web technologies with attention to detail to deliver experiences that look great and work smoothly across devices.
           </p>
-          <a class="inline-link" href="#contact" data-en="Have a project in mind? Let's talk ↗" data-ar="لديك مشروع؟ دعنا نتحدث ↗">Have a project in mind? Let's talk ↗</a>
+          <a class="inline-link" href="https://wa.me/201097139122" target="_blank" rel="noreferrer" data-en="Have a project in mind? Let's talk ↗" data-ar="لديك مشروع؟ دعنا نتحدث ↗">Have a project in mind? Let's talk ↗</a>
         </div>
       </div>
     </section>
 
-    <!-- 3. SKILLS SECTION -->
+    <!-- ================= قسم المهارات (Skills) ================= -->
     <section class="wrap section" id="skills">
-      <div class="label">02 <span data-en="WHAT I WORK WITH" data-ar="التقنيات التي أستخدمها">WHAT I WORK WITH</span></div>
+      <div class="label">
+        <span class="num">02</span>
+        <span data-en="WHAT I WORK WITH" data-ar="التقنيات التي أستخدمها">WHAT I WORK WITH</span>
+      </div>
+      
       <div class="heading">
         <h2 data-en="Tools & technologies." data-ar="الأدوات والتقنيات.">Tools & <em>technologies.</em></h2>
         <p data-en="The technologies I use to bring modern web interfaces to life." data-ar="تقنيات أستخدمها لبناء واجهات ويب عصرية وتفاعلية.">The technologies I use to bring modern web interfaces to life.</p>
@@ -149,19 +164,23 @@
       </div>
     </section>
 
-    <!-- 4. PROJECTS SECTION -->
+    <!-- ================= قسم المشاريع (Projects) ================= -->
     <section class="wrap section" id="projects">
-      <div class="label">03 <span data-en="SELECTED WORK" data-ar="أعمال مختارة">SELECTED WORK</span></div>
+      <div class="label">
+        <span class="num">03</span>
+        <span data-en="SELECTED WORK" data-ar="أعمال مختارة">SELECTED WORK</span>
+      </div>
+      
       <div class="heading">
         <h2 data-en="A few things I've built." data-ar="بعض المشاريع التي نفذتها.">A few things I've <em>built.</em></h2>
         <p data-en="A selection of websites designed and developed for different needs and industries." data-ar="مجموعة من المواقع التي صممتها وطورتها لاحتياجات ومجالات مختلفة.">A selection of websites designed and developed for different needs and industries.</p>
       </div>
       
       <div class="projects">
-        <!-- Project 1 -->
+        <!-- مشروع 1 -->
         <article>
-          <a class="preview" href="https://github.io" target="_blank" rel="noreferrer">
-            <img loading="lazy" src="https://thum.io" alt="Al-Mostafa Dental Center preview">
+          <a class="preview" href="https://adel-thapet.github.io/Al-Mostafa-Dental-Center/" target="_blank" rel="noreferrer">
+            <img loading="lazy" src="../adel-portfolio/assets/images/dental.png" alt="Al-Mostafa Dental Center preview">
             <span>↗</span>
           </a>
           <div class="project-meta">
@@ -170,15 +189,15 @@
               <h3>Al-Mostafa Dental Center</h3>
               <p data-en="A professional website for a dental care center." data-ar="موقع احترافي لمركز متخصص في رعاية الأسنان.">A professional website for a dental care center.</p>
             </div>
-            <a href="https://github.io" target="_blank" rel="noreferrer">↗</a>
+            <a href="https://adel-thapet.github.io/Al-Mostafa-Dental-Center/" target="_blank" rel="noreferrer">↗</a>
           </div>
           <div class="tags">HTML <span>CSS</span> JavaScript</div>
         </article>
 
-        <!-- Project 2 -->
+        <!-- مشروع 2 -->
         <article>
-          <a class="preview" href="https://github.io" target="_blank" rel="noreferrer">
-            <img loading="lazy" src="https://thum.io" alt="Mobile Shop preview">
+          <a class="preview" href="https://adel-thapet.github.io/mobile-shope2/" target="_blank" rel="noreferrer">
+            <img loading="lazy" src="./assets/images/mobile.png" alt="Mobile Shop preview">
             <span>↗</span>
           </a>
           <div class="project-meta">
@@ -187,15 +206,15 @@
               <h3>Mobile Shop</h3>
               <p data-en="An online store for mobile phones and accessories." data-ar="متجر إلكتروني للهواتف المحمولة والإكسسوارات.">An online store for mobile phones and accessories.</p>
             </div>
-            <a href="https://github.io" target="_blank" rel="noreferrer">↗</a>
+            <a href="https://adel-thapet.github.io/mobile-shope2/" target="_blank" rel="noreferrer">↗</a>
           </div>
           <div class="tags">HTML <span>CSS</span> JavaScript</div>
         </article>
 
-        <!-- Project 3 -->
+        <!-- مشروع 3 -->
         <article>
-          <a class="preview" href="https://github.io" target="_blank" rel="noreferrer">
-            <img loading="lazy" src="https://thum.io" alt="Shaalan Store preview">
+          <a class="preview" href="https://adel-thapet.github.io/shalaan-store2/" target="_blank" rel="noreferrer">
+            <img loading="lazy" src="./assets/images/shaalan.png" alt="Shaalan Store preview">
             <span>↗</span>
           </a>
           <div class="project-meta">
@@ -204,15 +223,15 @@
               <h3>Shaalan Store</h3>
               <p data-en="A product website for cameras and security systems." data-ar="موقع لعرض منتجات الكاميرات والأنظمة الأمنية.">A product website for cameras and security systems.</p>
             </div>
-            <a href="https://github.io" target="_blank" rel="noreferrer">↗</a>
+            <a href="https://adel-thapet.github.io/shalaan-store2/" target="_blank" rel="noreferrer">↗</a>
           </div>
           <div class="tags">HTML <span>CSS</span> JavaScript</div>
         </article>
 
-        <!-- Project 4 -->
+        <!-- مشروع 4 -->
         <article>
-          <a class="preview" href="https://github.io" target="_blank" rel="noreferrer">
-            <img loading="lazy" src="https://thum.io" alt="MIDO X GYM preview">
+          <a class="preview" href="https://adel-thapet.github.io/MIDO-X-GYM/" target="_blank" rel="noreferrer">
+            <img loading="lazy" src="./assets/images/gym.png" alt="MIDO X GYM preview">
             <span>↗</span>
           </a>
           <div class="project-meta">
@@ -221,15 +240,15 @@
               <h3>MIDO X GYM</h3>
               <p data-en="A bold landing page for a gym and fitness center." data-ar="صفحة تعريفية عصرية لجيم ومركز لياقة بدنية.">A bold landing page for a gym and fitness center.</p>
             </div>
-            <a href="https://github.io" target="_blank" rel="noreferrer">↗</a>
+            <a href="https://adel-thapet.github.io/MIDO-X-GYM/" target="_blank" rel="noreferrer">↗</a>
           </div>
           <div class="tags">HTML <span>CSS</span> JavaScript</div>
         </article>
 
-        <!-- Project 5 -->
+        <!-- مشروع 5 -->
         <article>
-          <a class="preview" href="https://github.io" target="_blank" rel="noreferrer">
-            <img loading="lazy" src="https://thum.io" alt="Miss Basma Ashour preview">
+          <a class="preview" href="https://adel-thapet.github.io/Miss-Basma-Ashour/" target="_blank" rel="noreferrer">
+            <img loading="lazy" src="./assets/images/english.png" alt="Miss Basma Ashour preview">
             <span>↗</span>
           </a>
           <div class="project-meta">
@@ -238,16 +257,20 @@
               <h3>Miss Basma Ashour</h3>
               <p data-en="An educational website for English lessons." data-ar="موقع تعليمي لعرض دروس اللغة الإنجليزية.">An educational website for English lessons.</p>
             </div>
-            <a href="https://github.io" target="_blank" rel="noreferrer">↗</a>
+            <a href="https://adel-thapet.github.io/Miss-Basma-Ashour/" target="_blank" rel="noreferrer">↗</a>
           </div>
           <div class="tags">HTML <span>CSS</span> JavaScript</div>
         </article>
       </div>
     </section>
 
-    <!-- 5. SERVICES SECTION -->
-    <section class="wrap section">
-      <div class="label">04 <span data-en="HOW I CAN HELP" data-ar="كيف يمكنني مساعدتك">HOW I CAN HELP</span></div>
+    <!-- ================= قسم الخدمات (Services) ================= -->
+    <section class="wrap section" id="services">
+      <div class="label">
+        <span class="num">04</span>
+        <span data-en="HOW I CAN HELP" data-ar="كيف يمكنني مساعدتك">HOW I CAN HELP</span>
+      </div>
+      
       <div class="heading">
         <h2 data-en="Services built around your goals." data-ar="خدمات تناسب أهدافك.">Services built around <em>your goals.</em></h2>
       </div>
@@ -271,39 +294,46 @@
       </div>
     </section>
 
-    <!-- 6. CONTACT SECTION -->
+    <!-- ================= قسم التواصل (Contact) ================= -->
     <section class="wrap contact" id="contact">
-      <div class="label">05 <span data-en="LET'S CONNECT" data-ar="لنتواصل">LET'S CONNECT</span></div>
+      <div class="label">
+        <span class="num">05</span>
+        <span data-en="LET'S CONNECT" data-ar="لنتواصل">LET'S CONNECT</span>
+      </div>
+      
       <h2 data-en="Have an idea? Let's build it." data-ar="لديك فكرة؟ دعنا ننفذها.">Have an idea?<br><em>Let's build it.</em></h2>
       <p data-en="Have a project, a question, or an opportunity? I'd be happy to hear from you." data-ar="هل لديك مشروع أو استفسار أو فرصة تعاون؟ يسعدني التواصل معك.">Have a project, a question, or an opportunity? I'd be happy to hear from you.</p>
       
       <div class="hero-buttons">
-        <a class="btn primary" href="mailto:adelthapet3@gmail.com" data-en="Send an Email ↗" data-ar="أرسل رسالة بريد ↗">Send an Email ↗</a>
-        <a class="btn secondary" href="https://wa.me." target="_blank" rel="noreferrer" data-en="WhatsApp ↗" data-ar="تواصل واتساب ↗">WhatsApp ↗</a>
+        <!-- يفتح نافذة إنشاء رسالة في Gmail مباشرة -->
+        <a class="btn primary" href="mailto:adelthapet3@gmail.com" target="_blank" rel="noreferrer" data-en="Send Gmail ↗" data-ar="راسلني عبر Gmail ↗">Send Gmail ↗</a>
+        <!-- يفتح محادثة واتساب مباشرة -->
+        <a class="btn secondary" href="https://wa.me/201097139122" target="_blank" rel="noreferrer" data-en="WhatsApp ↗" data-ar="واتساب ↗">WhatsApp ↗</a>
       </div>
       
       <div class="contact-info">
-        <a href="mailto:adelthapet3@gmail.com">adelthapet3@gmail.com</a>
-        <a href="https://wa.me" target="_blank" rel="noreferrer" class="phone-num">+20 109 713 9122</a>
+        <a href="mailto:adelthapet3@gmail.com" rel="noreferrer">adelthapet3@gmail.com</a>
+        <a href="https://wa.me/201097139122" target="_blank" rel="noreferrer" dir="ltr">+20 109 713 9122</a>
         <span data-en="Cairo, Egypt" data-ar="القاهرة، مصر">Cairo, Egypt</span>
       </div>
     </section>
-
   </main>
 
-  <!-- ================= FOOTER ================= -->
+  <!-- ================= الفوتر ================= -->
   <footer>
     <a class="logo" href="#home">A<span>.</span><small>delDev</small></a>
-    <span data-en="Designed & built by Adel Thapet Sadek." data-ar="تم التصميم والتطوير بواسطة عادل ثابت صادق.">Designed & built by Adel Thapet Sadek.</span>
+    <span data-en="Designed & built by Adel Thapet Sadek." data-ar="تصميم وتطوير عادل ثابت صادق.">Designed & built by Adel Thapet Sadek.</span>
     <a href="#home" data-en="BACK TO TOP ↑" data-ar="العودة للأعلى ↑">BACK TO TOP ↑</a>
   </footer>
 
-  <!-- ================= FLOATING WHATSAPP BUTTON ================= -->
-  <a href="https://wa.me." class="whatsapp-float" target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp">
-    <i class="fa-brands fa-whatsapp"></i>
+  <!-- ================= زر الواتساب العائم ================= -->
+  <a href="https://wa.me/201097139122" class="whatsapp-float" target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp" title="WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor">
+      <path d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.353.615 4.65 1.783 6.678L2.56 29.44l6.924-1.816A13.28 13.28 0 0 0 16.004 29.33c7.363 0 13.333-5.97 13.333-13.333 0-7.36-5.97-13.33-13.333-13.33zm7.768 18.887c-.325.915-1.89 1.748-2.625 1.858-.675.1-1.53.143-2.47-.156-.57-.182-1.3-.424-2.238-.828-3.938-1.7-6.51-5.665-6.706-5.928-.195-.262-1.6-2.128-1.6-4.06 0-1.933 1.012-2.883 1.372-3.275.36-.393.785-.49 1.047-.49.26 0 .523.003.752.014.24.012.564-.092.883.673.326.785 1.11 2.71 1.207 2.906.098.197.163.426.033.688-.13.262-.196.426-.392.655-.196.23-.412.513-.588.688-.196.196-.4.408-.172.8.23.393 1.02 1.682 2.19 2.724 1.505 1.34 2.773 1.756 3.165 1.953.392.196.62.163.85-.098.228-.262.98-1.145 1.242-1.538.26-.393.523-.327.882-.196.36.13 2.288 1.08 2.68 1.276.392.197.654.295.752.458.098.164.098.95-.228 1.865z"/>
+    </svg>
   </a>
 
-  <!-- ================= MAIN JAVASCRIPT ================= -->
+  <!-- ملف الجافاسكريبت -->
   <script src="assets/js/main.js"></script>
 </body>
 </html>

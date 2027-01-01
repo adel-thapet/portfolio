@@ -1,52 +1,48 @@
-/* ================= 1. MOBILE NAVIGATION MENU ================= */
+/* =========================================================
+   1. التحكم في قائمة الموبايل (Mobile Menu Toggle)
+========================================================= */
 const menuButton = document.querySelector('.menu');
 const nav = document.querySelector('.header nav');
 
-// Toggle mobile menu open/close
-menuButton.addEventListener('click', (e) => {
-  e.stopPropagation();
+menuButton.addEventListener('click', () => {
   const isOpen = nav.classList.toggle('open');
   menuButton.setAttribute('aria-expanded', isOpen);
 });
 
-// Close mobile menu when clicking any navigation link
-nav.querySelectorAll('a').forEach((link) => {
+// إغلاق القائمة تلقائياً عند الضغط على أي رابط
+nav.querySelectorAll('a').forEach(link => {
   link.addEventListener('click', () => {
     nav.classList.remove('open');
     menuButton.setAttribute('aria-expanded', 'false');
   });
 });
 
-// Close mobile menu when clicking outside the navbar
-document.addEventListener('click', (e) => {
-  if (nav.classList.contains('open') && !nav.contains(e.target) && e.target !== menuButton) {
-    nav.classList.remove('open');
-    menuButton.setAttribute('aria-expanded', 'false');
-  }
-});
-
-/* ================= 2. LANGUAGE SWITCHER (EN / AR) ================= */
+/* =========================================================
+   2. التبديل بين اللغة العربية والإنجليزية والاتجاهات
+========================================================= */
 const languageButton = document.getElementById('language');
 let language = 'en';
 
 languageButton.addEventListener('click', () => {
-  // Toggle between 'en' and 'ar'
   language = language === 'en' ? 'ar' : 'en';
   
-  // Update HTML lang attribute and RTL layout class
+  // تحديث خصائص الصفحة والاتجاه (RTL / LTR)
   document.documentElement.lang = language;
+  document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr';
   document.body.classList.toggle('rtl', language === 'ar');
   
-  // Update button label
+  // تغيير نص زر اللغة
   languageButton.textContent = language === 'en' ? 'عربي' : 'English';
   
-  // Translate all elements with data-en and data-ar attributes
-  document.querySelectorAll('[data-en][data-ar]').forEach((el) => {
+  // ترجمة جميع العناصر التي تحتوي على data-en و data-ar
+  document.querySelectorAll('[data-en][data-ar]').forEach(el => {
     el.textContent = el.dataset[language];
   });
 });
 
-/* ================= 3. THEME SWITCHER (DARK / LIGHT) ================= */
+/* =========================================================
+   3. التبديل بين الوضع الليلي والنهاري (Theme Toggle)
+========================================================= */
 const themeButton = document.getElementById('theme');
 
 themeButton.addEventListener('click', () => {
